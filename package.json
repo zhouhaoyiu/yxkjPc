@@ -23,7 +23,7 @@
     "@types/node": "26.6.12",
     "@vitejs/plugin-vue": "^6.1.1",
     "@vue/tsconfig": "0.9.1",
-    "oxlint": "^1.96.0",
+    "oxlint": "^1.97.0",
     "sass": "~1.109.0",
     "sass-loader": "^17.1.1",
     "typescript": "7.0.2",
