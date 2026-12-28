@@ -17,7 +17,7 @@
     "element-plus": "^2.14.10",
     "vue": "^3.5.48",
     "vue-axios": "^3.6.0",
-    "vue-router": "^5.7.6"
+    "vue-router": "^5.7.7"
   },
   "devDependencies": {
     "@types/node": "26.6.12",
