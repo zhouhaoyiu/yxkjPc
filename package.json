@@ -13,7 +13,7 @@
   },
   "dependencies": {
     "@lucide/vue": "1.96.0",
-    "axios": "^1.22.0",
+    "axios": "^1.23.0",
     "element-plus": "^2.14.10",
     "vue": "^3.5.48",
     "vue-axios": "^3.6.0",
